@@ -130,6 +130,13 @@
         "enabled": false
       },
       {
+        "description": "Automerge patch bumps of selector overrides (security pins on indirect packages)",
+        "matchDepTypes": ["pnpm.overrides", "pnpm-workspace.overrides"],
+        "matchDepNames": ["/^.+[@>]/"],
+        "matchUpdateTypes": ["patch"],
+        "automerge": true
+      },
+      {
         "matchUpdateTypes": ["patch"],
         "matchDepTypes": ["devDependencies", "dependencies"],
         "excludeDepNames": ["pnpm"],
