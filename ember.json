@@ -118,6 +118,12 @@
         "automerge": true
       },
       {
+        "description": "Automerge type-checking and test tooling that never ships",
+        "matchDepNames": ["@glint/**", "@ember/app-tsconfig", "testem", "@ember/test-waiters"],
+        "matchUpdateTypes": ["minor", "patch"],
+        "automerge": true
+      },
+      {
         "matchDepTypes": ["engines", "volta", "packageManager", "final"],
         "matchUpdateTypes": ["minor", "patch"],
         "automerge": true
